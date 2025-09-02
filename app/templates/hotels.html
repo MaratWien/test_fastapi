@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bookings</title>
+</head>
+<body>
+    <div>
+        {% for hotel in hotels %}
+        <div style="display:flex; margin-bottom: 15px; margin-left: 150px;">
+            <img src="{{ url_for('static', path='images/' + hotel.image_id|string + '.webp') }}"
+                 alt="Hotel photo" width="300">
+            <div>
+                <h1>{{hotel.name}}</h1>
+                <h3>{{hotel.location}}</h3>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>
